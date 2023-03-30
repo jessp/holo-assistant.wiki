@@ -33,6 +33,9 @@ Here it is assembled!
 
 I'm using the [Words API](https://www.wordsapi.com/) to give Maria the ability to define words when asked for the "meaning of," the "definition of" or to "define" something. I went with Words API since it had a nice (in my opinion) freemium model, and the definitions returned seem fairly complete and more naturalistic to speech.
 
-I'm working to upload a quick demo video here.
+
+https://user-images.githubusercontent.com/3848662/228904200-f8364c5f-0185-4275-9959-55e47b6b2901.mp4
+
+
 
 Maria is still a WIP and buggy, but I think these updates are quite fun!
